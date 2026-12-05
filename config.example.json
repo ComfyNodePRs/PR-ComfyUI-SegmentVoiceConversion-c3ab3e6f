@@ -1,0 +1,23 @@
+{
+  "orchestrator_python": "__SVC_HOME__/envs/whisper/bin/python",
+  "whisper_download_root": "__SVC_HOME__/models/whisper",
+  "env": {
+    "HF_HOME": "__SVC_HOME__/hf"
+  },
+  "methods": {
+    "seedvc": {
+      "label": "Seed-VC",
+      "license": "GPL-3.0",
+      "python": "__SVC_HOME__/envs/seedvc/bin/python",
+      "worker": "worker_seedvc.py",
+      "cwd": "__SVC_HOME__/src/seed-vc"
+    },
+    "chatterboxvc": {
+      "label": "Chatterbox VC",
+      "license": "MIT",
+      "python": "__SVC_HOME__/envs/chatterbox/bin/python",
+      "worker": "worker_chatterboxvc.py",
+      "cwd": null
+    }
+  }
+}
