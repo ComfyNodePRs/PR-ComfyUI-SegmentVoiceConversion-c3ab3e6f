@@ -9,6 +9,6 @@ dependencies = []
 Repository = "https://github.com/maepopi/ComfyUI-SegmentVoiceConversion"
 
 [tool.comfy]
-PublisherId = ""
+PublisherId = "drjusseaux"
 DisplayName = "Segment Voice Conversion"
 Icon = ""
